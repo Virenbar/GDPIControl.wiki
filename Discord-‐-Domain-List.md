@@ -3,13 +3,23 @@
 1. Save and close file
 1. Check **Use Userlist**
 ```txt
+discord-attachments-uploads-prd.storage.googleapis.com
+dis.gd
+discord.co
 discord.com
+discord.design
+discord.dev
 discord.gg
-discordapp.com
-updates.discord.com
-gateway.discord.gg
-cdn.discordapp.com
-media.discordapp.net
+discord.gift
+discord.gifts
 discord.media
-googleapis.com
+discord.new
+discord.store
+discord.tools
+discordapp.com
+discordapp.net
+discordmerch.com
+discordpartygames.com
+discord-activities.com
+discordactivities.com
 ```
